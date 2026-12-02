@@ -3,7 +3,7 @@ require( 'dotenv' ).config();
 const Fetch = require( '@11ty/eleventy-fetch' );
 
 const DEV_API = 'http://localhost:5178/api/v1/';
-const PROD_API = 'https://portal.mastersbasketballtournaments.com/api/v1/';
+const PROD_API = 'https://www.tournamentmanager.org/api/v1/';
 const TOURNAMENT = 'strathclyde-masters';
 
 const fetchJson = ( url, fetchOptions = {} ) => Fetch( url, {
